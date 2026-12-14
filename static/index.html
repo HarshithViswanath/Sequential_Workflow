@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Content Pipeline</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section>
+      <h1 class="title">Content Pipeline</h1>
+
+      <form id="form" class="input-card">
+        <label for="raw" class="sr-only">Raw text</label>
+        <textarea id="raw" placeholder="Paste your rough text here…" required></textarea>
+        <div class="input-row">
+          <p id="status" class="status" role="status"></p>
+          <button id="run" type="submit">Run pipeline</button>
+        </div>
+      </form>
+
+      <div class="grid">
+        <article class="card pad">
+          <div class="blob blob-left"></div>
+          <div class="content">
+            <h2>Copy Editing<br />and Cleanup</h2>
+            <p id="out-edited" class="body mid placeholder">The edited text appears here.</p>
+          </div>
+        </article>
+
+        <article class="card flex-col">
+          <div class="video-wrap">
+            <video autoplay loop muted playsinline
+              src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260421_072701_f6a01abb-eb30-4559-9d6e-774362defbc3.mp4"></video>
+            <div class="fade"></div>
+          </div>
+          <div class="bottom">
+            <h2>Script Writing<br />and Hook</h2>
+            <p id="out-script" class="body placeholder">The video script appears here.</p>
+          </div>
+        </article>
+
+        <article class="card pad">
+          <div class="blob blob-corner"></div>
+          <div class="content">
+            <h2>Hinglish<br />Localization</h2>
+            <p id="out-final" class="body low placeholder">The final Hinglish text appears here.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
